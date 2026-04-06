@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Travel Explorer</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Trebuchet MS', sans-serif;
+    background: linear-gradient(to right, #eef2f3, #dfe9f3);
+}
+
+nav {
+    background-color: #1e2a38;
+    padding: 0;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    position: relative;
+}
+
+nav ul li a {
+    display: block;
+    padding: 15px 25px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav ul li a:hover {
+    background-color: #3a86ff;
+    color: #fff;
+}
+
+nav ul li ul {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #ffffff;
+    display: none;
+    flex-direction: column;
+    min-width: 180px;
+    border-radius: 0 0 8px 8px;
+    overflow: hidden;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}
+
+nav ul li:hover ul {
+    display: block;
+}
+
+nav ul li ul li a {
+    color: #333;
+    padding: 12px 15px;
+    background-color: #ffffff;
+}
+
+nav ul li ul li a:hover {
+    background-color: #f1f1f1;
+    color: #3a86ff;
+}
+
+.container {
+    text-align: center;
+    padding: 40px;
+}
+
+h1 {
+    color: #1e2a38;
+    font-size: 40px;
+}
+
+p {
+    max-width: 700px;
+    margin: 20px auto;
+    font-size: 18px;
+    color: #444;
+}
+
+.images {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.images img {
+    width: 300px;
+    border-radius: 12px;
+    transition: transform 0.3s;
+}
+
+.images img:hover {
+    transform: scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <ul>
+        <li><a href="#">Destinations</a>
+            <ul>
+                <li><a href="#">Europe</a></li>
+                <li><a href="#">Asia</a></li>
+                <li><a href="#">North America</a></li>
+                <li><a href="#">Australia</a></li>
+            </ul>
+        </li>
+
+        <li><a href="#">Experiences</a>
+            <ul>
+                <li><a href="#">Adventure</a></li>
+                <li><a href="#">Food Tours</a></li>
+                <li><a href="#">Beach Trips</a></li>
+                <li><a href="#">Cultural</a></li>
+            </ul>
+        </li>
+
+        <li><a href="#">Planning</a>
+            <ul>
+                <li><a href="#">Budget Tips</a></li>
+                <li><a href="#">Packing Lists</a></li>
+                <li><a href="#">Travel Insurance</a></li>
+                <li><a href="#">Best Times</a></li>
+            </ul>
+        </li>
+
+        <li><a href="#">About</a>
+            <ul>
+                <li><a href="#">Our Story</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">FAQs</a></li>
+            </ul>
+        </li>
+    </ul>
+</nav>
+
+<!-- PAGE CONTENT -->
+<div class="container">
+    <h1>Explore the World </h1>
+    <p>
+        Welcome to Travel Explorer! Discover breathtaking destinations, plan unforgettable
+        trips, and find inspiration for your next adventure. Whether you're looking for
+        relaxing beaches or thrilling mountain hikes, we’ve got something for you.
+    </p>
+
+    <p>
+        Use the menu above to explore destinations, discover travel experiences, and
+        get helpful planning tips to make your journey smooth and exciting.
+    </p>
+
+    <div class="images">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+        <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d">
+        <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e">
+    </div>
+</div>
+
+</body>
+</html>
